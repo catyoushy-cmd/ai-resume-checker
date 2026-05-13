@@ -20,10 +20,6 @@ tsconfig.tsbuildinfo
 *.tsbuildinfo
 
 # Internal planning & AI-assistant files
-AUDIT.md
-PLAN.md
-COLORING_BOOK_PLAN.md
-SAVE_WIKI_PLAN.md
 .claude/
 
 # OS
